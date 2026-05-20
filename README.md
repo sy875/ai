@@ -671,16 +671,6 @@ The Knowledge Graph enables queries like:
 
 ---
 
-## 14. The Ask
-
-| Item | Amount |
-|:---|:---|
-| **Raising** | $500K Pre-Seed |
-| **Use of Funds** | 60% Engineering, 20% AI Infrastructure, 20% GTM |
-| **Timeline to MVP** | 16 weeks |
-| **Target** | 50 paying teams within 6 months of launch |
-| **Key Milestone** | $100K ARR within 12 months |
-
 ---
 
 ## 15. Why Now?
